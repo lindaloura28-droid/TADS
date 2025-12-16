@@ -1,4 +1,4 @@
-**Projeto Final – Desenvolvimento Front-End I**
+**Projeto Final – Desenvolvimento Front-End I - 1º Semestre**
 
 **Enma Bistrô** 
 
