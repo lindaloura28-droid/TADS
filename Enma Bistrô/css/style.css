@@ -1,0 +1,329 @@
+/*==================
+reset CSS
+====================*/
+
+* {
+padding:0;
+margin:0;
+vertical-align:baseline;
+list-style:none;
+border:0;
+
+}
+
+/*==================
+Cofigurações de CORES
+====================*/
+
+.cor-principal {
+    background-color: #581845 !important; 
+}
+
+.cor-de-fundo{
+    background-color: #F9F4E9 !important; 
+}
+
+.cor-de-texto{
+    background-color: #333333 !important; 
+}
+
+/*==================
+Tipografia
+====================*/
+
+/*Textos Gerais*/
+body,
+p,
+li,
+a,
+input,
+button
+span,
+textarea{
+    font-family: 'Poppins', sans-serif;   
+}
+
+/* Títulos e Destaques*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.titulos-bistro{
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700 !important;
+}
+
+/*Subtitulos*/
+.subtitulos-bistro{
+    font-size: 'Playfair Display', serif !important;
+    font-style: italic !important;
+}
+
+/*==================
+Botões personalizados
+====================*/
+
+.btn-vinho{
+    background-color: #581845 !important;
+    border-color:#581845 !important;
+    color: white !important;
+    transition: all 0.3s !important;
+}
+
+.btn-vinho:hover{
+    background-color:#3f1131 !important;
+    border-color:#3f1131 !important;
+    color: white !important;
+}
+
+/*==================
+Header Navbar
+====================*/
+
+header{
+    width: 100%;
+}
+
+.navbar-estilo,
+.navbar-nav,
+.nav-link {
+    background-color: #581845 !important;
+    color: #F9F4E9 !important;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+#logo {
+    height: 80px;
+    width: auto;
+    margin-right: 20px;
+}
+
+/*==================
+MAIN
+====================*/
+
+/*banner Carousel*/
+
+mg-carrossel {
+    height: 600px; /*Tamanho da imagem*/
+    object-fit: cover; /*não distorce a imagem*/ 
+    max-height: 80vh; /* 80% da altura da tela(viewport height */
+
+    /*filtro pra imagem*/
+    filter: brightness(0.6);
+    transition: filter 0.5s;
+}
+/* Tirar o filtro quando passa o mouse*/
+.carousel-item:hover .img-carrossel {
+    filter: brightness(0.8);
+}
+
+/*TExto embaixo do carrossel*/
+
+/*Deixa o texto melhor para ler*/
+.carousel-caption h5, 
+.carousel-caption p {
+    text-shadow: 2px 2px 10px #333333; /* Fazer as sombras das letras */
+    font-weight: bold;
+}
+
+/*Ajuste para o celular*/
+
+@media (max-width: 768px) {
+    .img-carrossel {
+        height: 300px; /*Altura menor para telas pequenas*/
+    }
+}
+
+/*----------> Cardapio <----------*/
+
+/* Titulo do cardapio */
+.titulo-bistro{
+    color: #581845;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    /*linhas laterais*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px
+
+}
+
+.titulo-bistro::before,
+.titulo-bistro::after{
+    content: "";
+    height: 2px;
+    background-color: #581845;
+    width: 60px;
+    display: block;
+}
+
+/* Subtitulo */
+.subtitulo-bistro{
+    font-style: italic;
+    color:#333333;
+    font-size: 1.1rem;
+}
+
+
+/*Estilo Cards Pratos*/
+
+.card-prato {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3  ease; /*Movimento fluido, para não ficar agarrando*/
+    height: 100%;
+}
+
+.card-prato:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Container da Imagem */
+.img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-container img {
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+.img-container:hover img {
+    transform: scale(1.1); /* Zoom na imagem ao passar o mouse */
+}
+
+/* Informações ao passar o mouse */
+.overlay-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(88, 24, 69, 0.85); /* Vinho mais suave */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.img-container:hover .overlay-info {
+    opacity: 1; /* Aparece ao passar o mouse */
+}
+
+/* Tipografia Específica do Card */
+
+/* Título do Prato Playfair Display */
+.card-footer-prato h4 {
+    color: #581845;
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Descrição (Poppins) */
+.descricao-prato {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+
+/* Fotos dos pratos */
+.pratos img{
+    width: 200px;
+    height: 200px;
+}    
+/*botão mostrar mais*/
+#btn-leia-mais {
+    display: block;
+    margin: 20px auto;
+}
+
+/* =========================================
+   ESTÉTICA DO FORMULÁRIO DE RESERVAS
+   ========================================= */
+
+/* Estilo dos Campos (Inputs e Textarea) */
+#reservas .form-control {
+    background-color: #fff;
+    border: 1px solid #3333333a;
+    border-radius: 8px; 
+    padding: 12px 15px; 
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Efeito quando clica para digitar */
+
+#reservas .form-control:focus {
+    border-color: #581845; 
+    box-shadow: 0 0 0 0.25rem rgba(88, 24, 69, 0.15); /* Brilho suave vinho */
+    outline: none;
+}
+
+/* Estilo das Labels */
+#reservas .form-label {
+    color: #581845; /* Vinho */
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* Checkbox Personalizado */
+#reservas .form-check-input:checked {
+    background-color: #581845 !important;
+    border-color: #581845 !important;
+}
+
+#reservas .form-check-input:focus {
+    border-color: #581845;
+    box-shadow: 0 0 0 0.25rem rgba(88, 24, 69, 0.15);
+}
+
+/* Texto de ajuda (email) */
+#emailHelp {
+    color: #ff0000c9; /*vemelhão suave pra darr segurança*/
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+/* Botão voltar ao topo */
+
+#btn-voltar-topo {
+    position: fixed;        
+    bottom: 20px;          
+    right: 20px;            
+    display: none;          
+    z-index: 1000;          
+    
+    border-radius: 50%;     
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    padding: 0;
+    line-height: 50px;      
+    text-align: center;
+    border: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#btn-voltar-topo:hover {
+    transform: scale(1.1);
+    background-color: #3f1131 !important;
+}

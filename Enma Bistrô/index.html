@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enma Bistrô</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="img/favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" href="img/favicon_io/android-chrome-192x192.png">
+</head>
+<body>
+   <header class="cor-principal">
+    <nav aria-label="Menu Principal" class="navbar navbar-expand-lg cor-principal navbar-dark"> 
+        
+        <div class="container"> 
+            <a href="#" class="navbar-brand">
+                <img src="img/logo.png" alt="Logo Enma Bistrô." style="width: 150px;">
+            </a>
+
+            <button class="navbar-toggler" 
+                    type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center mb-2 mb-lg-0 gap-3"> 
+                    <li class="nav-item">
+                        <a href="#cardapio" class="nav-link active" aria-current="page">CARDÁPIO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reservas" class="nav-link">RESERVAS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato" class="nav-link">CONTATO</a>
+                    </li>
+                </ul>
+                
+                <div class="d-none d-lg-block" style="width: 150px;">
+                    </div>
+
+            </div>
+        </div> 
+    </nav>
+</header>
+    
+    <main>
+        <section id="carrosel_de_imagens">
+            <div id="meuCarrossel" class="carousel slide" data-bs-ride="carousel">
+                
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/banners/banner1.png" class="d-block w-100 img-carrossel" alt="Banner do restaurante">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Bem-vindo ao Enma Bistrô</h5>
+                            <p>Perfeito para momentos especiais.</p>   
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="img/banners/banner2.png" class="d-block w-100 img-carrossel" alt="Ambiente do restaurante">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Ambiente Aconchegante</h5>
+                            <p>Experiência gastronômica única.</p>
+                           
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/banners/banner3.png" class="d-block w-100 img-carrossel" alt="Pratos deliciosos">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Pratos Deliciosos</h5>
+                            <p>Sabores que são pura magia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#meuCarrossel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#meuCarrossel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </section>
+       <section id="cardapio" class="py-5">
+        <div class="text-center mb-5">
+            <h1 class="visually-hidden">Enma Bistrô - Culinária Especial</h1>
+            <h2 class="titulo-bistro">Nosso Cardápio</h2>
+            <span class="subtitulo-bistro">Sabores inesquecíveis</span>
+        </div>
+        
+        
+        
+        <div class="container text-center">
+            <div class="row align-items-start g-4"> 
+                
+                <div class="col-12 col-md-6 col-lg-4"> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Tartare de Mignon Clássico.png" alt="Tartare de carne bovina elegantemente montado em prato de cerâmica escura, com gema de ovo de codorna, chalotas crocantes e pontos de emulsão de ervas." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">O início perfeito. Carne fresca cortada na ponta da faca, temperada com precisão e coroada com a cremosidade de uma gema de codorna confit e a crocância sutil da chalota. Uma explosão de sabor e textura em cada garfada.</p>
+                                <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Entrada: Tartare de Mignon Clássico</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4"> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Peixe Robalo Grelhado com Purê de Ervilhas e Hortelã.png" alt="Filé de robalo com pele dourada e crocante sobre purê verde vibrante de ervilhas, decorado com aspargos e flores comestíveis roxas em prato branco." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">Delicadeza em sua forma mais pura. O robalo apresenta uma pele perfeitamente crocante e carne úmida, repousando sobre um purê de ervilhas e hortelã que traz um frescor jardim ao prato, finalizado com aspargos e flores comestíveis.</p>
+                                <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Peixe: Robalo Grelhado com Purê de Ervilhas e Hortelã</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4"> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Massa Tortelloni de Abóbora na Manteiga de Sálvia.png" alt="Massa artesanal tortelloni recheada com abóbora, servida em molho de manteiga de sálvia com avelãs torradas e lascas de queijo pecorino em tigela de cerâmica." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">Um abraço em forma de massa. Nossos tortellonis artesanais, recheados com abóbora assada adocicada, são banhados em uma rica manteiga de sálvia dourada, trazendo notas de nozes torradas e o toque salgado do Pecorino.</p>
+                            <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Massa: Tortelloni de Abóbora na Manteiga de Sálvia</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4 prato-extra d-none "> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Carne Vermelha Stinco de Cordeiro Braseado com Polenta.png" alt="Stinco de cordeiro braseado lentamente com molho de vinho tinto escuro e brilhante, servido sobre polenta cremosa e cenouras assadas em prato rústico." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">Uma imersão em sabores profundos. O cordeiro, cozido lentamente até desmanchar do osso, é envolto em um molho de redução de vinho tinto brilhante e intenso, servido sobre uma polenta cremosa que conforta o paladar.</p>
+                                <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Carne Vermelha: Stinco de Cordeiro Braseado com Polenta</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4 prato-extra d-none"> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Ave de Caça Codorna Recheada com Cogumelos Selvagens.png" alt="Codorna assada dourada cortada ao meio revelando recheio de cogumelos, servida com batatas e cogumelos selvagens salteados no prato." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">Codorna assada com precisão, apresentando uma pele dourada e crocante que esconde um recheio aromático de cogumelos selvagens, servida com batatas fondant e um molho rico que une todos os elementos.</p>
+                                <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Ave de Caça: Codorna Recheada com Cogumelos Selvagens</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4 prato-extra d-none"> 
+                    <div class="card-prato shadow-sm">
+                        <div class="img-container">
+                            <img src="img/cardapio/Sobremesa Domo de Chocolate e Framboesa.png" alt="Sobremesa luxuosa: um domo de chocolate brilhante com folhas de ouro comestível, lascas de chocolate e framboesas frescas sobre espirais de coulis vermelho em prato branco." class="img-fluid w-100">
+                            <div class="overlay-info">
+                                <p class="descricao-prato">Indulgência pura. Um domo de chocolate amargo com glaçagem espelhada, que derrete na boca, equilibrado pela acidez vibrante do coulis e das framboesas frescas, finalizado com a sofisticação de lascas de chocolate e ouro comestível.</p>
+                                <a href="#reservas" class="btn btn-outline-light btn-sm mt-2">Reservar Mesa</a>
+                            </div>
+                        </div>
+                        <div class="card-footer-prato p-3">
+                            <h3>Sobremesa: Domo de Chocolate e Framboesa</h3>
+                        </div>
+                    </div>
+                </div>
+               
+            </div> 
+            <button id="btn-leia-mais" class="btn btn-vinho">Ver cardápio completo</button>
+            
+            
+        </div> 
+        </section>
+        <section id="reservas" class="my-5">
+            <div class="text-center mb-5">
+                <h2 class="titulo-bistro">Faça sua Reserva</h2>
+                <p class="text-muted mt-2">Garanta seu momento especial conosco</p>
+            </div>
+            
+            <div class="container"> 
+                <div class="row justify-content-center">
+                    <div class="col-lg-8"> <form id="form-reservas">
+                            
+                            <div class="mb-3">
+                                <label for="inputNome" class="form-label">Nome Completo</label>
+                                <input type="text" class="form-control" id="inputNome" name="nome" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="inputTelefone" class="form-label">Telefone</label>
+                                <input type="tel" class="form-control" id="inputTelefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label">Endereço de E-mail</label>
+                                <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp" name="email" required>
+                                <div id="emailHelp" class="form-text">Nunca compartilharemos seu e-mail com mais ninguém.</div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="inputData" class="form-label">Data da Reserva</label>
+                                    <input type="date" class="form-control" id="inputData" name="data" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="inputHorario" class="form-label">Horário</label>
+                                    <input type="time" class="form-control" id="inputHorario" name="horario" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="inputObservacoes" class="form-label">Observações (Opcional)</label>
+                                <textarea class="form-control" id="inputObservacoes" name="observacoes" rows="3"></textarea>
+                            </div>
+                            
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="checkConfirmacao" required>
+                                <label class="form-check-label" for="checkConfirmacao">Confirmo que as informações acima estão corretas.</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-vinho">Enviar Reserva</button>
+                            
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cor-principal text-white py-5" id="contato">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-md-6 mb-4">
+                    <h5 class="text-uppercase mb-4">Enma Bistrô</h5>
+                    <p>
+                        Oferecendo uma fusão de sabores e uma experiência gastronômica inesquecível. Reserve sua mesa e desfrute!
+                    </p>
+                    <p class="mt-4 d-block d-md-none small">
+                        &copy; 2025 Enma Bistrô. Todos os direitos reservados.
+                    </p>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <h5 class="text-uppercase mb-4">Fale Conosco</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> Rua Fictícia, 123 - Centro, Cidade</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> contato@enmabistro.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i> (XX) XXXX-XXXX</p>
+                    
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3" aria-label="Instagram"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white me-3" aria-label="Facebook"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white" aria-label="whatsapp"><i class="bi bi-whatsapp fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-12 text-center border-top border-secondary pt-3 d-none d-md-block">
+                    <p class="mb-0 small">&copy; 2025 Enma Bistrô. Todos os direitos reservados.</p>
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+
+    <button type="button" class="btn btn-vinho btn-floating shadow-lg" id="btn-voltar-topo" aria-label="Voltar ao topo">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
